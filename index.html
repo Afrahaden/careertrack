@@ -1,74 +1,77 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CareerTrack</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CareerTrack</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header>
-<strong>◈ CareerTrack</strong>
-<nav id="nav" hidden>
-<button data-page="Dashboard">Dashboard</button>
-<button data-page="Applications">Applications</button>
-<button data-page="Upcoming">Upcoming</button>
-<button data-page="Settings">Settings</button>
-</nav>
-<select id="theme" aria-label="Theme">
-<option value="system">System</option>
-<option value="light">Light</option>
-<option value="dark">Dark</option>
-</select>
-</header>
-<div id="toast" hidden>
-<span id="message" role="status" aria-atomic="true">
-</span>
-<button id="toastClose" type="button" aria-label="Dismiss notification">×</button>
-</div>
-<main>
-<section id="auth">
-<h1>Your next opportunity starts here.</h1>
-<p>Keep your applications and documents in one private workspace.</p>
-<form id="login">
-<label>Email<input type="email" name="email" required>
-</label>
-<label>Password<input type="password" name="password" minlength="8" required>
-</label>
-<button class="primary">Sign in</button>
-<button type="button" id="signup">Create account</button>
-<button type="button" id="reset">Reset password</button>
-</form>
-</section>
-<section id="workspace" hidden>
-<div class="heading">
-<h1 id="heading">
-</h1>
-<button id="add" class="primary">+ New application</button>
-</div>
-<div id="content">
-</div>
-</section>
-<section id="editor" class="panel" hidden>
-<form id="edit">
-<div class="heading">
-<h2 id="editorTitle">Application</h2>
-<button type="button" data-close="editor">Back</button>
-</div>
-<div id="fields" class="fields">
-</div>
-<p id="draftStatus" class="muted" role="status">
-</p>
-<div class="toolbar">
-<button class="primary">Save application</button>
-<button type="button" id="discard">Discard draft</button>
-</div>
-</form>
-<section id="details">
-</section>
-</section>
-</main>
-<script type="module" src="app.js">
-</script>
+    <header>
+        <strong>◈ CareerTrack</strong>
+        <nav id="nav" hidden>
+            <button data-page="Dashboard">Dashboard</button>
+            <button data-page="Applications">Applications</button>
+            <button data-page="Upcoming">Upcoming</button>
+            <button data-page="Settings">Settings</button>
+        </nav>
+        <select id="theme" aria-label="Theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+        </select>
+    </header>
+    <div id="toast" hidden>
+        <span id="message" role="status" aria-atomic="true">
+        </span>
+        <button id="toastClose" type="button" aria-label="Dismiss notification">×</button>
+    </div>
+    <main>
+        <section id="auth">
+            <h1>Your next opportunity starts here.</h1>
+            <p>Keep your applications and documents in one private workspace.</p>
+            <form id="login">
+                <label>Email<input type="email" name="email" required>
+                </label>
+                <label>Password<input type="password" name="password" minlength="8" required>
+                </label>
+                <button class="primary">Sign in</button>
+                <button type="button" id="signup">Create account</button>
+                <button type="button" id="reset">Reset password</button>
+            </form>
+        </section>
+        <section id="workspace" hidden>
+            <div class="heading">
+                <h1 id="heading">
+                </h1>
+                <button id="add" class="primary">+ New application</button>
+            </div>
+            <div id="content">
+            </div>
+        </section>
+        <section id="editor" class="panel" hidden>
+            <form id="edit">
+                <div class="heading">
+                    <h2 id="editorTitle">Application</h2>
+                    <button type="button" data-close="editor">Back</button>
+                </div>
+                <div id="fields" class="fields">
+                </div>
+                <p id="draftStatus" class="muted" role="status">
+                </p>
+                <div class="toolbar">
+                    <button class="primary">Save application</button>
+                    <button type="button" id="discard">Discard draft</button>
+                </div>
+            </form>
+            <section id="details">
+            </section>
+        </section>
+    </main>
+    <script type="module" src="app.js">
+    </script>
 </body>
+
 </html>
